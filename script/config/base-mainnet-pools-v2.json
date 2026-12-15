@@ -230,5 +230,53 @@
 		"positionWidth": 50,
 		"symbol": "USDC-HOODc",
 		"twapInterval": 120
+	},
+	{
+		"compoundToken": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+		"maxTickDeviation": 20,
+		"pool": "0x611ab290422d534D9595b01e648911fefA963137",
+		"positionWidth": 50,
+		"symbol": "USDC-MRVLc",
+		"twapInterval": 60
+	},
+	{
+		"compoundToken": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+		"maxTickDeviation": 20,
+		"pool": "0x8468bFD8A3c5bB04C44dabF3329D7902F340B12b",
+		"positionWidth": 50,
+		"symbol": "USDC-WDCc",
+		"twapInterval": 60
+	},
+	{
+		"compoundToken": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+		"maxTickDeviation": 20,
+		"pool": "0x80997E422e1d03f8d41Fe831A306df674128050d",
+		"positionWidth": 50,
+		"symbol": "USDC-ADBEc",
+		"twapInterval": 60
+	},
+	{
+		"compoundToken": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+		"maxTickDeviation": 20,
+		"pool": "0xe2935CD42271a31afDeDAEebc1e491214202E6b0",
+		"positionWidth": 50,
+		"symbol": "USDC-NOWc",
+		"twapInterval": 60
+	},
+	{
+		"compoundToken": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+		"maxTickDeviation": 20,
+		"pool": "0x10658504d00D3D65610c0FD72a81B6926109117A",
+		"positionWidth": 50,
+		"symbol": "USDC-UBERc",
+		"twapInterval": 60
+	},
+	{
+		"compoundToken": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+		"maxTickDeviation": 20,
+		"pool": "0x62B5452E80E50B047dcF6dd3Fb6a1D266C678eB5",
+		"positionWidth": 50,
+		"symbol": "USDC-ORCLc",
+		"twapInterval": 60
 	}
 ]
